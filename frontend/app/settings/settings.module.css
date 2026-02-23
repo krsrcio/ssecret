@@ -1,0 +1,106 @@
+.layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 16px;
+}
+
+.menu {
+  position: sticky;
+  top: 90px;
+  align-self: start;
+}
+
+.menu a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.menu a:hover,
+.active {
+  background: #f2f1ff;
+}
+
+.sectionList {
+  display: grid;
+  gap: 10px;
+}
+
+.sectionItem {
+  border: 1px solid #ddd8f0;
+  background: #faf9ff;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.sectionItem h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.sectionItem p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+}
+
+.field {
+  display: grid;
+  gap: 5px;
+}
+
+.field label {
+  font-size: 14px;
+  color: #4f4a6b;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+}
+
+.field textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.form button {
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent-strong);
+  color: #fff;
+  font-weight: 600;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.status {
+  margin: 4px 0 0;
+  font-size: 14px;
+}
+
+.error {
+  color: #a52f53;
+}
+
+@media (max-width: 860px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .menu {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+}

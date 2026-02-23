@@ -1,0 +1,74 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 16px;
+}
+
+.headingRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.headingRow button {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: #faf9ff;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.notifications {
+  display: grid;
+  gap: 10px;
+}
+
+.notificationItem {
+  display: flex;
+  gap: 12px;
+  border: 1px solid #ddd8f0;
+  background: #faf9ff;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.notificationItem img,
+.followerItem img {
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.notificationItem a {
+  font-weight: 600;
+}
+
+.notificationItem p,
+.followerItem p {
+  margin: 3px 0 0;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.followerList {
+  display: grid;
+  gap: 10px;
+}
+
+.followerItem {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  border: 1px solid #ddd8f0;
+  background: #faf9ff;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

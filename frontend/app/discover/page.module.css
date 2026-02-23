@@ -1,0 +1,72 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 16px;
+}
+
+.trendGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.trendItem {
+  border: 1px solid #ddd8f0;
+  background: #faf9ff;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.trendItem h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.trendItem p {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.suggestionList {
+  display: grid;
+  gap: 10px;
+}
+
+.suggestionItem {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid #ddd8f0;
+  background: #faf9ff;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.suggestionItem img {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.suggestionItem strong,
+.suggestionItem a {
+  font-size: 15px;
+}
+
+.suggestionItem p {
+  margin: 2px 0 0;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .trendGrid {
+    grid-template-columns: 1fr;
+  }
+}

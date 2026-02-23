@@ -1,0 +1,41 @@
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 20px 40px;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(50, 42, 80, 0.08);
+}
+
+.title {
+  margin: 0 0 10px;
+}
+
+.subtle {
+  color: var(--text-muted);
+}
+
+.items {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0 0;
+}
+
+.item {
+  border: 1px solid #ddd8f0;
+  background: #faf9ff;
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.backLink {
+  display: inline-flex;
+  margin-top: 14px;
+  font-weight: 600;
+  color: #4a4470;
+}

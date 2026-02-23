@@ -1,0 +1,35 @@
+:root {
+  --bg: #d1cfe8;
+  --surface: #ffffff;
+  --surface-alt: #f2f1ff;
+  --text: #221f32;
+  --text-muted: #5f5a74;
+  --border: #bab6d8;
+  --accent: #8f7de8;
+  --accent-strong: #6c57d8;
+  --danger: #cb5878;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #dad8ee 0%, #c8c5e4 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}

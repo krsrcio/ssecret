@@ -1,0 +1,18 @@
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env.*.local
+frontend/*.tsbuildinfo
+
+# Python / Django
+backedn/.venv/
+backedn/venv/
+backedn/__pycache__/
+backedn/**/*.pyc
+backedn/db.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db

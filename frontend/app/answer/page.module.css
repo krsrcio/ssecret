@@ -1,0 +1,34 @@
+.list {
+  max-width: 680px;
+  margin: 0 auto;
+  display: grid;
+  gap: 10px;
+}
+
+.comment {
+  display: flex;
+  gap: 10px;
+  border: 1px solid #ddd8f0;
+  border-radius: 12px;
+  background: #faf9ff;
+  padding: 10px;
+}
+
+.comment img {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.comment strong {
+  display: block;
+}
+
+.comment small {
+  color: var(--text-muted);
+}
+
+.comment p {
+  margin: 6px 0 0;
+}

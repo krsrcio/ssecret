@@ -1,0 +1,114 @@
+.wrap {
+  max-width: 760px;
+  margin: 24px auto 40px;
+  padding: 0 20px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 10px 24px rgba(41, 32, 76, 0.1);
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  font-size: 24px;
+  color: #463f67;
+}
+
+.profileImage {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 999px;
+  display: block;
+  margin: 8px auto 14px;
+  border: 3px solid #f0edff;
+}
+
+.name {
+  text-align: center;
+  margin: 0;
+}
+
+.pronouns {
+  margin: 6px 0 0;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.counts {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 16px 0;
+}
+
+.counts div {
+  text-align: center;
+}
+
+.counts strong {
+  display: block;
+  font-size: 22px;
+}
+
+.counts span {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.follow {
+  margin: 14px auto 0;
+  display: block;
+  width: 180px;
+  text-align: center;
+  border: 0;
+  border-radius: 12px;
+  padding: 10px;
+  background: #a19dca;
+  color: #fff;
+  font-weight: 700;
+}
+
+.followed {
+  background: #d1cfe8;
+  color: #4f4a6b;
+}
+
+.bio {
+  margin-top: 16px;
+  border: 1px solid #dbcbe0;
+  border-radius: 14px;
+  padding: 14px;
+  background: #f8edf0;
+  color: #442a35;
+}
+
+.tabs {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.tabs button {
+  border: 1px solid #ddd8f0;
+  border-radius: 10px;
+  padding: 10px;
+  background: #faf9ff;
+  color: #575459;
+  font-weight: 700;
+}
+
+@media (max-width: 580px) {
+  .profileImage {
+    width: 160px;
+    height: 160px;
+  }
+}
